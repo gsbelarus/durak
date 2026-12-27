@@ -1,0 +1,32 @@
+applicationId: 1208c1f3833f4db349808fadcc9823e7
+name: Дурань
+defaultLocale: be
+starterVersion: 0.1.0
+sourceRevision: 6f550062a3f106b4167ff963913badbf1fe724e7
+sourceDirty: false
+runtime:
+  database: none
+  authentication: none
+libraries:
+  - name: "@gdmn/db-er"
+    version: 0.0.0
+    archive: vendor/gdmn-db-er-0.0.0.tgz
+    sha256: aad012f4b1f82154c022290b1003ddb1691e04e3d76d6d1599b9adebc1030093
+  - name: "@gdmn/model-system"
+    version: 0.1.0
+    archive: vendor/gdmn-model-system-0.1.0.tgz
+    sha256: 917a219247765f011035f322d6a4c63581d1918bd6c798588f667d59f8fd15fe
+  - name: "@gdmn/model-reference"
+    version: 0.1.0
+    archive: vendor/gdmn-model-reference-0.1.0.tgz
+    sha256: e33d6834abab1508e336ceb0f3fdce7b2b2f03dea1f56c8212b577bdfc29c024
+  - name: "@gdmn/data-model-tools"
+    version: 0.1.0
+    archive: vendor/gdmn-data-model-tools-0.1.0.tgz
+    sha256: c2f2a71eeac87038019f01c359c4212d51bc218825f489b7cd74b0b0f5e64589
+tools:
+  node: v26.14.0
+  pnpm: pnpm@12.30.1
+  next: 16.5.3
+  typescript: npm:@typescript/typescript6@6.0.2
+  typescriptNative: npm:typescript@7.1.2
