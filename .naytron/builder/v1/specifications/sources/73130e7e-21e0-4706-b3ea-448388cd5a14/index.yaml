@@ -1,0 +1,40 @@
+id: 73130e7e-21e0-4706-b3ea-448388cd5a14
+digest: 39625d5404b4c5ddc3fa40e77c78a798638447b7135bdd1fe7aaceaedb0eed52
+capturedAt: 2026-12-27T18:28:33.405Z
+sources:
+  - id: 9284e7a0-c6f1-4542-a4b5-64489c472a9f
+    path: doc/spec/durak-multi-player.md
+    kind: md
+    renditionVersion: 1
+    status: readable
+    length: 7884
+    revision: 985228da8db1a55981f0c3ad100dfad4449ead87641a53ce03acdca007b1371c
+    textRevision: 985228da8db1a55981f0c3ad100dfad4449ead87641a53ce03acdca007b1371c
+  - id: 785f7b82-961c-434c-b60d-c9d9dcfd85ee
+    path: conversation/969581ef-3c6f-4701-9b25-cdd2b3fb8afc/430f66e4-b835-4155-b2ef-62e9cde66627
+    kind: message
+    revision: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    textRevision: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    renditionVersion: 1
+    status: readable
+    length: 0
+    origin:
+      kind: message
+      conversationId: 969581ef-3c6f-4701-9b25-cdd2b3fb8afc
+      messageId: 430f66e4-b835-4155-b2ef-62e9cde66627
+      role: user
+      contentDigest: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - id: af3631fb-fd7c-4047-af8a-bdb0ef5e43ee
+    path: conversation/969581ef-3c6f-4701-9b25-cdd2b3fb8afc/f3d0e15f-add6-4e24-b93e-589f055f129e
+    kind: message
+    revision: 3141f42086544481a240510faaadf0534af03a4c617f51bf2d0908c10153f88a
+    textRevision: 3141f42086544481a240510faaadf0534af03a4c617f51bf2d0908c10153f88a
+    renditionVersion: 1
+    status: readable
+    length: 309
+    origin:
+      kind: message
+      conversationId: 969581ef-3c6f-4701-9b25-cdd2b3fb8afc
+      messageId: f3d0e15f-add6-4e24-b93e-589f055f129e
+      role: assistant
+      contentDigest: 3141f42086544481a240510faaadf0534af03a4c617f51bf2d0908c10153f88a

@@ -1,0 +1,12 @@
+id: 5b9acd9f-b99d-4ea1-b155-0a8953fb60c1
+capturedAt: 2026-12-27T18:28:12.616Z
+sources:
+  - id: 7e811757-ac1c-4469-8b79-075b0029d41e
+    path: doc/spec/durak-multi-player.md
+    kind: md
+    renditionVersion: 1
+    status: readable
+    length: 7884
+    revision: 985228da8db1a55981f0c3ad100dfad4449ead87641a53ce03acdca007b1371c
+    textRevision: 985228da8db1a55981f0c3ad100dfad4449ead87641a53ce03acdca007b1371c
+digest: fcc3a7ac6e085d946bbee22b4eae2f95d5320368d7339154fa86fc794ae74562

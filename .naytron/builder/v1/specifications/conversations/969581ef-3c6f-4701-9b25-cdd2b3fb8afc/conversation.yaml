@@ -1,0 +1,21 @@
+id: 969581ef-3c6f-4701-9b25-cdd2b3fb8afc
+messages:
+  - id: 430f66e4-b835-4155-b2ef-62e9cde66627
+    role: user
+    content: ""
+    createdAt: 2026-12-27T18:27:59.697Z
+    attachments:
+      - doc/spec/durak-multi-player.md
+    attachmentRevisions:
+      - path: doc/spec/durak-multi-player.md
+        revision: 985228da8db1a55981f0c3ad100dfad4449ead87641a53ce03acdca007b1371c
+        snapshotId: 5b9acd9f-b99d-4ea1-b155-0a8953fb60c1
+        sourceId: 7e811757-ac1c-4469-8b79-075b0029d41e
+  - id: f3d0e15f-add6-4e24-b93e-589f055f129e
+    role: assistant
+    content: Падрыхтаваны праект карткавай гульні «Дурань» для некалькіх гульцоў з
+      інтэрфейсам па-беларуску і без базы дадзеных. Перад стварэннем вы зможаце
+      праверыць налады праграмы. Пасля наладкі можна будзе абмеркаваць або
+      ўдакладніць спецыфікацыю ў чаце, а затым папрасіць мяне стварыць праграму
+      або націснуць «Build».
+    createdAt: 2026-12-27T18:28:09.436Z

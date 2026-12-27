@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "diagrams": [
+    {
+      "id": "room-lifecycle",
+      "title": "Жыццё пакоя і аднаўленне сесіі",
+      "kind": "state",
+      "path": "doc/diagrams/room-lifecycle.mmd",
+      "sourceIdentity": "0643f67a02607510be0a649786e9fe19a92ba092c89020fc311c8e2551786733",
+      "basis": "application",
+      "links": [
+        {
+          "element": "Waiting",
+          "label": "Склад пакоя і правы ўладальніка",
+          "artifact": {"key": "durak-rooms", "kind": "file", "label": "Кіраванне пакоямі", "path": "src/server/durak-rooms.ts", "revision": "593f41991b428cae6cd0202d25bc831f80df6e25807e2b96ea80e5811e782580"}
+        },
+        {
+          "element": "Playing",
+          "label": "Сесія і аднаўленне месца",
+          "artifact": {"key": "durak-api", "kind": "action", "label": "Стан гульца і каманды", "path": "src/app/api/party/route.ts", "revision": "0562162c2732ae319bb5edb465375de88d2605e7e82b77263973449934ed1b15", "route": "/api/party"}
+        }
+      ]
+    },
+    {
+      "id": "trick",
+      "title": "Кола атакі, абароны і падкідвання",
+      "kind": "activity",
+      "path": "doc/diagrams/trick.mmd",
+      "sourceIdentity": "0643f67a02607510be0a649786e9fe19a92ba092c89020fc311c8e2551786733",
+      "basis": "application",
+      "links": [
+        {
+          "element": "Defend",
+          "label": "Праверка дазволеных хадоў",
+          "artifact": {"key": "durak-rules", "kind": "file", "label": "Правілы гульні", "path": "src/server/durak-rules.ts", "revision": "35b6c767f61b560c857a424368ecc51ea6676a046462b4b6d425cc17f13951b7"}
+        }
+      ]
+    }
+  ]
+}
